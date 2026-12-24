@@ -1,0 +1,64 @@
+/* A band of light in the colors of mochi fillings goes over the page and leaves the other theme behind.
+   `theme.js` moves it, by changing --sweep from 0 to 160. */
+@property --sweep {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.sweep {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  view-transition-name: sweep;
+  --at: calc(var(--sweep) * 1vmax);
+  opacity: min(1, var(--sweep) / 18, (160 - var(--sweep)) / 25);
+  background:
+    radial-gradient(
+      circle at calc(38% + var(--sweep) * 0.12%) var(--from),
+      transparent calc(var(--at) - 34vmax),
+      #ffb3c199 calc(var(--at) - 24vmax),
+      #ffe08a99 calc(var(--at) - 15vmax),
+      transparent calc(var(--at) - 5vmax)
+    ),
+    radial-gradient(
+      circle at calc(60% - var(--sweep) * 0.1%) var(--from),
+      transparent calc(var(--at) - 38vmax),
+      #cdb4f0 calc(var(--at) - 29vmax),
+      #ffb3c1 calc(var(--at) - 23vmax),
+      #ffe08a calc(var(--at) - 17vmax),
+      #c5e1a5 calc(var(--at) - 11vmax),
+      #a8d8ea calc(var(--at) - 6vmax),
+      transparent var(--at)
+    );
+}
+
+.sweeping {
+  &::view-transition {
+    pointer-events: none;
+  }
+  /* The transition lasts as long as this does. */
+  &::view-transition-group(root) {
+    animation: sweep-hold 1.5s;
+  }
+  &::view-transition-group(sweep),
+  &::view-transition-new(sweep),
+  &::view-transition-old(root) {
+    animation: none;
+  }
+  &::view-transition-new(root) {
+    animation: none;
+    mask-image: radial-gradient(
+      circle at 50% var(--from),
+      #000 calc(var(--sweep) * 1vmax - 28vmax),
+      transparent calc(var(--sweep) * 1vmax - 12vmax)
+    );
+  }
+}
+
+@keyframes sweep-hold {
+  to {
+    visibility: visible;
+  }
+}

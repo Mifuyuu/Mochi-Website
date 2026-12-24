@@ -1,0 +1,24 @@
+:root{
+  color-scheme:light dark;
+  --back:light-dark(#ffefcc,#241a10);
+  --text:light-dark(#4a2f1b,#fbe9cb);
+  --soft:light-dark(#7a5c42,#cdb28e);
+  --line:light-dark(#e3c391,#5b4329);
+}
+[data-theme=light]{color-scheme:light}
+[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--text);font:17px/1.65 "Segoe UI","Leelawadee UI",system-ui,sans-serif}
+main,footer{max-width:42rem;margin:0 auto;padding:0 1.5rem}
+img.shot{display:block;width:100%;max-width:60rem;height:auto;margin:0 auto}
+h1{font-size:2rem;line-height:1.2;margin:3rem 0 .5rem}h2{font-size:1.25rem;line-height:1.3;margin:2.5rem 0 .5rem}
+p,ul,ol{margin:.75rem 0}ul,ol{padding-left:1.25rem}li{margin:.35rem 0}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--line);outline-offset:3px;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:.95em}th,td{text-align:left;vertical-align:top;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--line)}
+.soft,footer{color:var(--soft)}footer{margin-top:3.5rem;padding-bottom:3rem;font-size:.9rem}footer a{margin-right:1.25rem}
+.theme{position:absolute;top:1rem;right:1rem;width:2.75rem;height:2.75rem;padding:.7rem;border:0;border-radius:50%;background:none;color:var(--soft);cursor:pointer}
+.theme:hover{background:color-mix(in srgb,var(--line) 45%,transparent)}
+.theme:focus-visible{outline:3px solid var(--line)}
+.theme svg{display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* It shows what a click brings. */
+[data-theme=light] .sun,[data-theme=dark] .moon,:root:not([data-theme]) .theme{display:none}
