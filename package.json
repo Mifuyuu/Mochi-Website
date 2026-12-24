@@ -1,0 +1,12 @@
+{
+  "name": "mochi-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "requests": "vercel env pull .env.local --yes && node --env-file=.env.local requests.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}

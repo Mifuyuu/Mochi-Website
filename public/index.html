@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mochi, a calm desktop app for Gmail</title>
+<meta name="description" content="A desktop app for Gmail on Windows. It keeps your accounts in one calm window, and naps when nothing is left to read.">
+<meta property="og:title" content="Mochi, a calm desktop app for Gmail">
+<meta property="og:description" content="A desktop app for Gmail on Windows. It keeps your accounts in one calm window, and naps when nothing is left to read.">
+<meta property="og:image" content="https://mochi-desktop.vercel.app/img/share.png">
+<link rel="icon" href="./icon.png">
+<link rel="preload" href="./fonts/rounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./sweep.css">
+<script src="./theme.js"></script>
+<script type="module" src="page.js"></script>
+<meta name="google-site-verification" content="5vQjc_dySWERlPoKJa4oojgjKjApmrR8tQ5W2tdoFF8">
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+<div class="hero">
+<header class="top wide">
+<a class="brand" href="./"><svg viewBox="2 8 60 48" aria-hidden="true"><mask id="fold"><path fill="#fff" d="M0 0H64V64H0Z"/><path d="M2 20L26 38Q32 42 38 38L62 20" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></mask><path fill="currentColor" mask="url(#fold)" d="M32 10C48 10 60 21 60 37C60 50 52 54 32 54C12 54 4 50 4 37C4 21 16 10 32 10Z"/></svg>Mochi</a>
+<nav aria-label="Main"><a href="./#tour">What it does</a><a href="./#private">Privacy</a><a href="./#questions">Questions</a></nav>
+<button type="button" class="theme" aria-label="Change the theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="sun" cx="12" cy="12" r="4.5"/><path class="sun" d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+<a class="press" href="./#access">Request access</a>
+</header>
+<div class="wide">
+<div class="words">
+<h1>Read it all.<br>Let Mochi sleep.</h1>
+<div>
+<p class="lead">Mochi is a desktop app for Gmail on Windows. It keeps your accounts in one calm window, and when nothing is left to read, its mochi takes a nap.</p>
+<p class="act"><a class="press" href="#access">Request access</a><a href="#tour">See what it does</a></p>
+</div>
+</div>
+<div class="seat"><button type="button" class="mochi drops" aria-label="Poke the mochi"></button>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/read-dark.webp"><img class="window" src="img/read-light.webp" width="1980" height="1296" alt="The Mochi window with an inbox and an open message about three new mochi. All mail in these pictures is made up."></picture></div>
+</div>
+</div>
+<main>
+<section class="tour" id="tour" data-step="all">
+<div class="stage"><div class="seat"><button type="button" class="mochi" aria-label="Poke the mochi"></button>
+<picture class="all"><source media="(prefers-color-scheme: dark)" srcset="img/home-dark.webp"><img class="window" src="img/home-light.webp" width="1980" height="1296" alt="Two accounts and seven folders beside an inbox." loading=lazy></picture>
+<picture class="many"><source media="(prefers-color-scheme: dark)" srcset="img/select-dark.webp"><img class="window" src="img/select-light.webp" width="1980" height="1296" alt="Four messages are selected, with buttons to archive or delete them together." loading=lazy></picture>
+<picture class="write"><source media="(prefers-color-scheme: dark)" srcset="img/write-dark.webp"><img class="window" src="img/write-light.webp" width="1980" height="1296" alt="A reply with a list and a file is written beside the message it answers." loading=lazy></picture>
+<picture class="nap"><source media="(prefers-color-scheme: dark)" srcset="img/nap-dark.webp"><img class="window" src="img/nap-light.webp" width="1980" height="1296" alt="Every message is read, and the mochi is asleep." loading=lazy></picture></div></div>
+<div class="steps">
+<article data-step="all"><h2>Every account in one window</h2><p class="lead">Change between accounts with a click. Each keeps its own inbox, stars, archive, spam and trash, just as in Gmail.</p></article>
+<article data-step="many"><h2>Clear the pile in one go</h2><p class="lead">Tick a few messages, or press Ctrl+A for all that are shown. Archive or delete them together. If it was too much, Undo brings them back.</p></article>
+<article data-step="write"><h2>Answer without losing your place</h2><p class="lead">What you write stays open while you look something up in other mail. Lists, links, quotes and up to 25 MB of files are there when you need them.</p></article>
+<article data-step="nap"><h2>Then there is nothing left</h2><p class="lead">When your inbox is read, the mochi falls asleep. Close the window and Mochi goes on looking for new mail, and tells you when some arrives.</p></article>
+</div>
+</section>
+<section class="wide">
+<h2>One key for most things</h2>
+<p class="lead act">Try them here. They go by their place on the keyboard, so they work while you type Thai too.</p>
+<div class="keyboard" role="group" aria-label="Keys"><div><span aria-hidden="true">Q</span><span aria-hidden="true">W</span><button type="button" class="soda" data-code="KeyE" data-does="E archives." aria-label="E archives">E<small>Archive</small></button><button type="button" class="yolk" data-code="KeyR" data-does="R writes a reply." aria-label="R writes a reply">R<small>Reply</small></button><span aria-hidden="true">T</span><span aria-hidden="true">Y</span><button type="button" class="matcha" data-code="KeyU" data-does="U marks as read or unread." aria-label="U marks as read or unread">U<small>Unread</small></button><button type="button" class="strawberry" data-code="KeyI" data-does="I marks as important." aria-label="I marks as important">I<small>Important</small></button><span aria-hidden="true">O</span><span aria-hidden="true">P</span></div><div><span aria-hidden="true">A</span><button type="button" class="yolk" data-code="KeyS" data-does="S gives a star." aria-label="S gives a star">S<small>Star</small></button><span aria-hidden="true">D</span><button type="button" class="taro" data-code="KeyF" data-does="F forwards." aria-label="F forwards">F<small>Forward</small></button><span aria-hidden="true">G</span><span aria-hidden="true">H</span><button type="button" class="matcha" data-code="KeyJ" data-does="J reports spam." aria-label="J reports spam">J<small>Spam</small></button><span aria-hidden="true">K</span><span aria-hidden="true">L</span></div><div><span aria-hidden="true">Z</span><span aria-hidden="true">X</span><span aria-hidden="true">C</span><span aria-hidden="true">V</span><span aria-hidden="true">B</span><span aria-hidden="true">N</span><span aria-hidden="true">M</span><button type="button" class="taro" data-code="Slash" data-does="/ starts a search." aria-label="/ starts a search">/<small>Search</small></button><button type="button" class="strawberry" data-code="Delete" data-does="Del moves to Trash." aria-label="Delete moves to Trash">Del<small>Delete</small></button></div></div>
+<p class="said" aria-live="polite">Press a key, or point at one.</p>
+</section>
+<section class="dark" id="private"><div class="wide">
+<h2>Your mail stays between you and Google</h2>
+<div class="path">
+<div><strong>Your computer</strong><span>Mochi, and what it keeps</span></div>
+<span><svg viewBox="0 0 200 40" preserveAspectRatio="xMidYMid slice" aria-label="Mail goes both ways" role="img"><path d="M6 12H194"/><path class="back" d="M6 28H194"/></svg></span>
+<div class="google"><strong>Google</strong><span>Your mail in Gmail</span></div>
+<div class="none"><strong>The developer of Mochi</strong><span>Has no server for your mail, and receives none of it</span></div>
+</div>
+<dl class="facts">
+<div><dt>You sign in on Google’s own page</dt><dd>Mochi never sees your password. The key it gets instead is kept by Windows, where it keeps your other sign-ins.</dd></div>
+<div><dt>What is kept is locked</dt><dd>Senders, subjects, previews and the message you are writing are encrypted on your computer. The text of your mail is not kept at all.</dd></div>
+<div><dt>Pictures wait until you ask</dt><dd>Pictures from the web can tell a sender that you opened a message, so they stay hidden until you want them.</dd></div>
+<div><dt>Leaving takes one click</dt><dd>Sign out, and Mochi deletes what it kept of that account and gives its key back to Google. The <a href="privacy/">privacy policy</a> has the details.</dd></div>
+</dl>
+</div></section>
+<section class="wide questions" id="questions">
+<h2>Good to know before you ask</h2>
+<div><details name="questions"><summary>What does it cost?</summary><p>Nothing. Mochi is free, and shows no advertising.</p></details><details name="questions"><summary>Which computers does it run on?</summary><p>Windows, for now. A version for Mac is not ready.</p></details><details name="questions"><summary>Why does Google show a warning when I sign in?</summary><p>Google has not reviewed Mochi yet, so it calls the app unverified. You decide whether to go on, and you can end the access at any time in your Google Account.</p></details><details name="questions"><summary>What does Mochi ask Google for?</summary><p>Two things: to read, change and send mail in Gmail, which is what a mail program does, and to see your name and profile picture, to show which account is which.</p></details><details name="questions"><summary>When will I hear back?</summary><p>Invitations are sent by hand, so there is no fixed day. You get an invitation, and no newsletter.</p></details><details name="questions"><summary>Who makes it?</summary><p>One developer, Mifuyuu. To ask something, <a href="https://github.com/Mifuyuu/Mochi-Website/issues">open an issue on GitHub</a>. Everyone can read it, so leave out anything private.</p></details></div>
+</section>
+<section class="ask" id="access"><div class="wide">
+<div>
+<h2>Try Mochi early</h2>
+<p class="lead act">Mochi is still being tested. Leave the address you use for Gmail to be invited to the trial.</p>
+<form novalidate>
+<label for="email">Your Gmail address</label>
+<div class="line"><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="name@gmail.com" aria-describedby="told about"><button class="press">Request access</button></div>
+<div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<p role="status" id="told"></p>
+<p id="about">Only this address and the day you asked are saved, to invite you. See the <a href="privacy/">privacy policy</a>. Changed your mind? Enter the address and <button type="button" class="leave">take it off the list</button>.</p>
+</form>
+</div>
+<button type="button" class="mochi" aria-label="Poke the mochi"></button>
+</div></section>
+</main>
+<footer class="wide">
+<p><a href="./">Mochi</a><a href="./privacy/">Privacy policy</a><a href="./terms/">Terms of use</a><a href="https://github.com/Mifuyuu/Mochi-Website/issues">Contact</a></p>
+<p>Mochi is not made or endorsed by Google. Gmail is a trademark of Google LLC.</p>
+</footer>
+</body>
+</html>
