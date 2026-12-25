@@ -825,9 +825,6 @@ footer {
   .hero .words {
     padding-bottom: 11rem;
   }
-  .hero .disc {
-    bottom: calc(100% - 5rem);
-  }
   .said {
     text-align: left;
   }
