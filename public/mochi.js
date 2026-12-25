@@ -37,7 +37,7 @@ export function rest(mochi, asleep) {
 const all = [...document.querySelectorAll(".mochi")];
 all.forEach((mochi, n) => {
   mochi.innerHTML = draw(n);
-  rest(mochi, false);
+  rest(mochi, mochi.classList.contains("afloat"));
   mochi.addEventListener("click", () => wobble(mochi));
   // It has just landed.
   if (mochi.classList.contains("drops")) mochi.addEventListener("animationend", () => wobble(mochi), { once: true });

@@ -59,7 +59,7 @@ async function send(method, done) {
     if (answer.ok) {
       tell(done, false);
       field.value = "";
-      document.querySelector(".ask .mochi").click();
+      document.querySelector(".afloat").click();
     } else {
       const { message } = await answer.json().catch(() => ({}));
       tell(answer.status === 429 ? "That was a lot of requests. Wait a minute and try again." : (message ?? "Your request could not be sent. Try again in a few minutes."), true);
