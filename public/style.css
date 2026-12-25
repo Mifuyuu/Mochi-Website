@@ -34,6 +34,7 @@
   --line: light-dark(#33200f29, #fff3d92e);
   --button: light-dark(var(--cocoa), var(--yolk));
   --on-button: light-dark(#fff, var(--cocoa));
+  --deep: light-dark(#124f86, #0c3361);
   --sea: clamp(11rem, 25vw, 22rem);
 }
 [data-theme="light"] {
@@ -692,7 +693,7 @@ footer {
   color: #fff3d9;
   --ink: #fff3d9;
 }
-/* Four waves, none like another, each at its own pace. */
+/* Four waves, none like another, each at its own pace. Like the sea, the nearer the deeper. */
 .sea {
   position: relative;
   height: var(--sea);
@@ -707,22 +708,22 @@ footer {
 }
 .sea .far {
   height: 88%;
-  fill: light-dark(#ff9fb4, #d64b7f);
+  fill: light-dark(#a9e4ea, #4d9fbd);
 }
 .sea .mid {
   height: 66%;
-  fill: light-dark(#b594f0, #7a4fe0);
+  fill: light-dark(#5cc5dc, #2a78a8);
   animation-duration: 34s;
   animation-direction: reverse;
 }
 .sea .near {
   height: 46%;
-  fill: light-dark(#5fb9e6, #1f86cf);
+  fill: light-dark(#2590c8, #17548a);
   animation-duration: 27s;
 }
 .sea .front {
   height: 27%;
-  fill: #14245c;
+  fill: var(--deep);
   animation-duration: 19s;
 }
 .afloat {
@@ -754,7 +755,7 @@ footer {
 .deep {
   position: relative;
   margin-top: -2px;
-  background: #14245c;
+  background: var(--deep);
   font-size: 0.9375rem;
 }
 .deep .wide {
@@ -775,7 +776,7 @@ footer {
 }
 .deep p {
   flex-basis: 100%;
-  color: #b9c5ee;
+  color: #c3dcef;
 }
 
 /* The policy and the terms. */
