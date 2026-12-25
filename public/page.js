@@ -1,5 +1,22 @@
 import { rest } from "./mochi.js";
 
+// Where there is room and a mouse, Mochi itself takes the place of its first picture.
+if (matchMedia("(min-width: 64rem) and (hover: hover)").matches && !navigator.connection?.saveData) {
+  addEventListener("load", () => {
+    const seat = document.querySelector(".hero .seat");
+    const frame = document.createElement("iframe");
+    frame.title = "Mochi to try, with made-up mail";
+    frame.src = "demo/index.html";
+    // The size that the picture was taken at.
+    new ResizeObserver(() => frame.style.setProperty("--scale", seat.clientWidth / 1100)).observe(seat);
+    frame.addEventListener("ready", () => {
+      seat.classList.add("live");
+      seat.querySelector("img").alt = "";
+    });
+    seat.append(frame);
+  });
+}
+
 // The window changes with the words beside it.
 const tour = document.querySelector(".tour");
 const watch = new IntersectionObserver(

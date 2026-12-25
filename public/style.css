@@ -280,6 +280,34 @@ input {
 .hero .window {
   position: relative;
 }
+.hero iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1100px;
+  height: 720px;
+  border: 0;
+  border-radius: calc(0.8rem / var(--scale));
+  transform: scale(var(--scale));
+  transform-origin: 0 0;
+}
+.hero .hint {
+  position: absolute;
+  bottom: calc(100% + 1.1rem);
+  font-weight: 600;
+}
+.hero iframe,
+.hero .hint {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.5s,
+    visibility 0.5s;
+}
+.live :is(iframe, .hint) {
+  opacity: 1;
+  visibility: visible;
+}
 .act {
   display: flex;
   flex-wrap: wrap;
