@@ -273,11 +273,6 @@ input {
 [data-theme="dark"] .disc g {
   opacity: 0.38;
 }
-.hero .disc {
-  right: 3%;
-  bottom: calc(100% - 11vw);
-  width: clamp(13rem, 36vw, 31rem);
-}
 .hero .window {
   position: relative;
 }
